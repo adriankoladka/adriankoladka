@@ -4,4 +4,5 @@ Tech stack:
 - SQL,
 - Azure data services,
 - Terraform,
-- Azure DevOps.
+- Azure DevOps,
+- Confluent Cloud.
